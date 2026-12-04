@@ -1,0 +1,39 @@
+A flat vector mascot sheet of sixteen cat heads, arranged in a perfect 4 x 4 grid on plain warm off-white paper.
+
+STRICT RULES
+- Absolutely no text, no letters, no numbers, no labels, no captions, no signature, no watermark, no logo anywhere.
+- No grid lines, no frames, no cards, no circles behind the heads, no shadows, no gradients, no outlines, no highlights, no fur texture, no whiskers.
+- Every cat faces forward, perfectly symmetrical, same size, centred in its cell, with equal margins in every cell.
+- Flat matte solid fills only. Simple geometric shapes. No outlines.
+
+HOW EVERY CAT IS BUILT
+- Head: a soft square (square with slightly rounded corners) or a perfect circle.
+- Two triangular ears sitting on top of the head, in a lighter or darker tint of the body colour, either tall and upright or rotated outward and shorter.
+- Eyes: two round dots OR two horizontal rounded bars.
+- Nose: a small solid inverted triangle.
+- Mouth: a small solid vertical oval (mouth open) OR a short horizontal rounded bar (mouth closed).
+Facial features are near-black on the light body colours and warm off-white on the dark body colours.
+
+THE GRID, ROW BY ROW (top row first, left to right)
+Row 1 — blue family, square head, mouth open, ears darkening left to right:
+  1. #7EA8D8, ears tall and upright, dot eyes
+  2. #4E7FB5, ears tall and upright, bar eyes
+  3. #2F5C8C, ears rotated outward and shorter, dot eyes
+  4. #20415F, ears rotated outward and shorter, bar eyes
+Row 2 — amber family, circle head, mouth open:
+  5. #FFCE55, ears tall and upright, dot eyes
+  6. #F0B21E, ears tall and upright, bar eyes
+  7. #C98A12, ears rotated outward and shorter, dot eyes
+  8. #8A5F12, ears rotated outward and shorter, bar eyes
+Row 3 — sage family, square head, mouth closed:
+  9. #D3DEB4, ears tall and upright, dot eyes
+ 10. #BCCB98, ears tall and upright, bar eyes
+ 11. #93A86B, ears rotated outward and shorter, dot eyes
+ 12. #63784A, ears rotated outward and shorter, bar eyes
+Row 4 — dusty rose family, circle head, mouth closed:
+ 13. #F2BDB2, ears tall and upright, dot eyes
+ 14. #E8A498, ears tall and upright, bar eyes
+ 15. #C97F72, ears rotated outward and shorter, dot eyes
+ 16. #9C5A50, ears rotated outward and shorter, bar eyes
+
+Background is one single flat colour, #FCFAF6, edge to edge, no texture, no vignette. Keep generous empty margin around the whole grid. Looks like a Swiss design-school specimen sheet of mascot variants.

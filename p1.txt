@@ -1,0 +1,30 @@
+Redraw the attached reference sheet as a finished, high-end editorial research poster.
+
+LAYOUT (keep from the reference, do not invent a new one)
+Landscape poster on warm off-white paper (#FCFAF6). A thin saturated yellow bar (#FFC400) runs along the very top edge. Left margin holds a small uppercase grey kicker and a huge serif italic title "FEEL Personality". The main body is a precise 4 columns x 4 rows grid of sixteen mascot marks with thin hairline rules separating them. A separate band across the bottom explains four single dimensions.
+
+THE SIXTEEN MASCOTS
+Every cat is built from the same parts on the same grid, so they read as one family of sixteen personalities, not sixteen unrelated characters:
+- head: soft square with slightly rounded corners OR perfect circle
+- ears: two solid triangles in a darker or lighter tint of the body colour, either tall and upright, or rotated outward and shorter
+- eyes: either two round dots, or two horizontal rounded bars
+- nose: a small solid inverted triangle
+- mouth: either a small solid oval (open) or a short horizontal rounded bar (closed)
+Keep every cat dead simple, flat, matte, no outlines, no gradients, no shading, no fur texture, no whiskers. Faces look forward, symmetric, calm and a little stoic — the charm comes from the geometry, not from a smile.
+
+FOUR COLOUR FAMILIES (four columns, one family per column, light to dark going down)
+column 1 blue #7EA8D8 #4E7FB5 #2F5C8C #20415F
+column 2 amber #FFCE55 #F0B21E #C98A12 #8A5F12
+column 3 sage #D3DEB4 #BCCB98 #93A86B #63784A
+column 4 dusty rose #F2BDB2 #E8A498 #C97F72 #9C5A50
+On the darker tints the facial features flip to warm white instead of near-black. Each cat sits on the paper with no circle behind it, no shadow, no card, no rounded rectangle container.
+
+TEXT — render these exact strings and nothing else, in a clean grotesque sans (for small caps) and a high-contrast serif italic (for the title). No other words, no Chinese characters, no lorem ipsum, no decorative glyphs, no signature.
+Top left kicker: MEALMATE / COMPANION RESEARCH
+Title: FEEL Personality
+Column headers above the grid, small grey uppercase: EXPLORE / SENSITIVE · EXPLORE / COMPOSED · STABLE / SENSITIVE · STABLE / COMPOSED
+Sixteen four-letter codes, small grey letterspaced uppercase, one to the left of each cat: OVSR OVCR NVSR NVCR OVSW OVCW NVSW NVCW OQSR OQCR NQSR NQCR OQSW OQCW NQSW NQCW
+Bottom band, four short labels: EARS · MOUTH · EYES · HEAD
+
+STYLE
+Swiss editorial layout, generous white space, perfectly aligned baselines, hairlines at 10% opacity, colour used only for the mascots. Looks like a printed design-school research sheet, not a marketing infographic. Absolutely no 3D render, no glossy plastic, no glow, no drop shadows, no bokeh, no photography.

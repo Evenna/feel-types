@@ -1,0 +1,13 @@
+Restyle the attached sheet as sixteen physical objects — but reproduce the reference EXACTLY, cell by cell.
+
+WHAT MUST STAY IDENTICAL TO THE REFERENCE
+- The 4 x 4 grid, the order of the sixteen characters, and the colour of every single cell.
+- Every cell's geometry: the head shape (soft square vs perfect circle), the ear angle, the eye type (round dots vs horizontal bars), the nose triangle and the mouth (vertical oval vs horizontal bar) must match the reference cell in the same position. Do not redesign, do not swap, do not simplify.
+- Ears differ across the grid: in the left two columns the ears are tall and upright, in the right two columns the ears are rotated outward and shorter. Keep that difference — it is the most important thing in the sheet.
+- Dark cells keep pale off-white facial features; light cells keep near-black features.
+
+WHAT CHANGES
+Turn each flat mark into a soft matte clay / paper-pulp figurine: chunky rounded volumes, gentle satin surface, no gloss, no plastic shine, no fingerprints, no roughness. Soft even daylight from the upper left, one faint natural contact shadow per figurine, nothing else. Read as a ceramic-and-paper collectible series photographed from above on one sheet of warm off-white paper.
+
+STRICT
+No text, no letters, no numbers, no labels, no captions, no watermark, no signature. No grid lines, no frames, no cards, no props, no fabric, no desk. All sixteen figurines the same size, centred in equal cells, equal margins, wide clean margin around the whole sheet. Single flat background colour #FCFAF6 edge to edge.

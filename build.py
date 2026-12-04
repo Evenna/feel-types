@@ -116,8 +116,9 @@ def desktop():
             col = fam["tints"][c]
             add(f'<div style="position:absolute;left:{x}px;top:{y}px;width:{COL_W}px;'
                 f'height:{TILE_H}px;border-top:1px solid {HAIR}">'
-                f'<div style="position:absolute;left:8px;top:14px">{face(code, col, 166)}</div>'
-                f'<div style="position:absolute;left:186px;top:30px;width:{COL_W-206}px">'
+                f'<img src="m{r}{c}.png" width="182" height="182" alt="" '
+                f'style="position:absolute;left:-4px;top:4px">'
+                f'<div style="position:absolute;left:186px;top:32px;width:{COL_W-200}px">'
                 f'<div class="code">{code}</div>'
                 f'<div style="margin-top:16px"><span class="cn">{cn}</span>'
                 f'<span class="lat">{en}</span></div>'
@@ -149,22 +150,26 @@ def desktop():
         'ONE AXIS · ONE GEOMETRIC VARIABLE</div>')
 
     ty = by + 54
+    PAIRS = [((0, 0), (0, 2)), ((0, 0), (2, 0)), ((0, 0), (0, 1)), ((0, 0), (1, 0))]
     for i, (letter, part, part_cn, k1, k2, w1, w2, beh) in enumerate(BAND):
         x = GL + i * COL_W
+        (r1, c1), (r2, c2) = PAIRS[i]
         add(f'<div style="position:absolute;left:{x+14}px;top:{ty}px;width:{COL_W-40}px">'
             f'<span class="serif" style="font-size:27px;font-style:italic;margin-right:10px">'
             f'{letter}</span><span class="micro">{part} · {part_cn}</span></div>')
-        add(f'<div style="position:absolute;left:{x+12}px;top:{ty+40}px;display:flex;gap:34px;'
+        add(f'<div style="position:absolute;left:{x+4}px;top:{ty+30}px;display:flex;gap:26px;'
             f'align-items:flex-start">'
-            f'<div style="text-align:center">{face(k1, "#E4DFD2", 74)}'
+            f'<div style="text-align:center">'
+            f'<img src="m{r1}{c1}.png" width="104" height="104" alt="">'
             f'<div class="cap">{w1}</div></div>'
-            f'<div style="text-align:center">{face(k2, "#E4DFD2", 74)}'
+            f'<div style="text-align:center">'
+            f'<img src="m{r2}{c2}.png" width="104" height="104" alt="">'
             f'<div class="cap">{w2}</div></div></div>')
-        add(f'<div style="position:absolute;left:{x+14}px;top:{ty+152}px;width:{COL_W-46}px;'
+        add(f'<div style="position:absolute;left:{x+14}px;top:{ty+156}px;width:{COL_W-46}px;'
             f'font-size:12.5px;line-height:1.5">{beh}</div>')
         if i:
             add(f'<div style="position:absolute;left:{x}px;top:{ty-6}px;width:1px;'
-                f'height:196px;background:{HAIR}"></div>')
+                f'height:200px;background:{HAIR}"></div>')
 
     add(f'<div class="micro" style="position:absolute;left:{M}px;top:{ty+52}px;width:156px;'
         'line-height:1.95;letter-spacing:.12em">READ A CODE<br>LEFT TO RIGHT<br>'
@@ -211,9 +216,9 @@ def mobile():
         for c, (code, cn, en, line) in enumerate(fam["types"]):
             tiles.append(
                 f'<div style="width:356px;border-top:1px solid {HAIR};padding:16px 0 20px">'
-                f'<div style="display:flex;gap:12px;align-items:flex-start">'
-                f'{face(code, fam["tints"][c], 104)}'
-                f'<div style="padding-top:6px">'
+                f'<div style="display:flex;gap:6px;align-items:flex-start">'
+                f'<img src="m{fi}{c}.png" width="116" height="116" alt="">'
+                f'<div style="padding-top:10px">'
                 f'<div class="code" style="font-size:10px">{code}</div>'
                 f'<div style="font-size:21px;font-weight:500;letter-spacing:.05em;'
                 f'margin-top:7px">{cn}</div>'
@@ -229,16 +234,20 @@ def mobile():
         f'<div class="micro" style="margin-top:10px">ONE AXIS · ONE GEOMETRIC VARIABLE · '
         f'左起 耳 · 嘴 · 眼 · 头</div></div>')
 
+    PAIRS = [((0, 0), (0, 2)), ((0, 0), (2, 0)), ((0, 0), (0, 1)), ((0, 0), (1, 0))]
     for i, (letter, part, part_cn, k1, k2, w1, w2, beh) in enumerate(BAND):
+        (r1, c1), (r2, c2) = PAIRS[i]
         add(f'<div style="padding:30px {MM}px 0;border-top:1px solid {HAIR};margin:{30 if i==0 else 26}px {MM}px 0;padding-top:24px">'
             f'<span class="serif" style="font-size:25px;font-style:italic;margin-right:12px">'
             f'{letter}</span><span class="micro">{part} · {part_cn}</span>'
-            f'<div style="display:flex;gap:40px;margin-top:18px;align-items:flex-start">'
-            f'<div style="text-align:center">{face(k1, "#E4DFD2", 86)}'
+            f'<div style="display:flex;gap:26px;margin-top:16px;align-items:flex-start">'
+            f'<div style="text-align:center">'
+            f'<img src="m{r1}{c1}.png" width="118" height="118" alt="">'
             f'<div class="cap">{w1}</div></div>'
-            f'<div style="text-align:center">{face(k2, "#E4DFD2", 86)}'
+            f'<div style="text-align:center">'
+            f'<img src="m{r2}{c2}.png" width="118" height="118" alt="">'
             f'<div class="cap">{w2}</div></div>'
-            f'<div style="font-size:13px;line-height:1.6;width:420px;padding-top:26px">'
+            f'<div style="font-size:13px;line-height:1.6;width:400px;padding-top:34px">'
             f'{beh}</div></div></div>')
 
     add(f'<div style="padding:34px {MM}px {MM}px;margin-top:34px;border-top:1px solid {HAIR}">'
